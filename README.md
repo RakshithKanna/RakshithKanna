@@ -1,13 +1,15 @@
 
 <div align="center">
 
-  <img src="./assets/nexora-banner.svg" width="100%" alt="Rakshith Kanna — NEXORA" />
+  <img src="./assets/nexora-banner.svg" width="100%" alt="Rakshith Kanna — Developer Portfolio"/>
 
   <br/>
 
   <a href="#about-me">About</a>
   &nbsp; • &nbsp;
   <a href="#areas-of-interest">Interests</a>
+  &nbsp; • &nbsp;
+  <a href="#technical-skills">Skills</a>
 
 </div>
 
@@ -32,6 +34,14 @@ and grow as a developer.
 | Software Development | Building practical software solutions |
 | Cloud Computing | Understanding cloud technologies |
 | System Design | Understanding how systems work together |
+
+## Technical Skills
+
+Technologies and foundational concepts I have been learning.
+
+<div align="center">
+  <img src="./assets/technical-skills.svg" width="100%" alt="Technical skills: Python, Java, JavaScript, HTML, CSS, MySQL, Google Cloud, Azure, Linux and networking fundamentals"/>
+</div>
 
 ---
 
