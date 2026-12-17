@@ -1,50 +1,29 @@
-
 <div align="center">
+  <img src="./assets/nexora-banner.svg" width="100%" alt="Rakshith Kanna — Software development, AI and cloud computing. Exploring ideas. Engineering possibilities." />
 
-  <img src="./assets/nexora-banner.svg" width="100%" alt="Rakshith Kanna — Developer Portfolio"/>
-
-  <br/>
-
-  <a href="#about-me">About</a>
-  &nbsp; • &nbsp;
-  <a href="#areas-of-interest">Interests</a>
-  &nbsp; • &nbsp;
-  <a href="#technical-skills">Skills</a>
-
+  <a href="#about-me">About</a> · <a href="#areas-of-interest">Interests</a> · <a href="#technical-skills">Skills</a>
 </div>
-
----
 
 ## About Me
 
-I'm Rakshith Kanna, a technology enthusiast with an interest
-in software development, artificial intelligence and cloud computing.
-
-I enjoy understanding how technology works, exploring new
-concepts and turning ideas into practical applications.
-
-My goal is to continuously learn, build meaningful solutions
-and grow as a developer.
+I'm Rakshith Kanna, a technology enthusiast interested in software development, artificial intelligence and cloud computing. I enjoy understanding how systems work, experimenting with new ideas and turning knowledge into practical applications.
 
 ## Areas of Interest
 
-| Domain | Focus |
-| :--- | :--- |
-| Artificial Intelligence | Exploring intelligent applications |
-| Software Development | Building practical software solutions |
-| Cloud Computing | Understanding cloud technologies |
-| System Design | Understanding how systems work together |
+<div align="center">
+  <img src="./assets/interests.svg" width="100%" alt="Areas of interest: artificial intelligence, software engineering, cloud computing and system design." />
+</div>
 
 ## Technical Skills
 
 Technologies and foundational concepts I have been learning.
 
 <div align="center">
-  <img src="./assets/technical-skills.svg" width="100%" alt="Technical skills: Python, Java, JavaScript, HTML, CSS, MySQL, Google Cloud, Azure, Linux and networking fundamentals"/>
+  <img src="./assets/technical-skills.svg" width="100%" alt="Programming: Python, Java, JavaScript. Web and databases: HTML, CSS, MySQL. Cloud fundamentals: Google Cloud, Microsoft Azure. Systems and networking: Linux, networking fundamentals." />
 </div>
 
 ---
 
 <div align="center">
-  <sub>Exploring ideas. Engineering possibilities.</sub>
+  <img src="./assets/footer.svg" width="100%" alt="Stay curious. Keep building." />
 </div>
