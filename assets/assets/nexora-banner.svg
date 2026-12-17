@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1280"
+     height="420"
+     viewBox="0 0 1280 420"
+     role="img"
+     aria-labelledby="banner-title banner-desc">
+
+  <title id="banner-title">NEXORA GitHub Profile Banner</title>
+  <desc id="banner-desc">A futuristic static banner in midnight blue and purple for Rakshith Kanna's GitHub profile.</desc>
+
+  <defs>
+    <!-- Background gradient -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B17"/>
+      <stop offset="45%" stop-color="#0C1330"/>
+      <stop offset="100%" stop-color="#15103A"/>
+    </linearGradient>
+
+    <!-- Accent glow -->
+    <radialGradient id="leftGlow" cx="20%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#7C5CFF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7C5CFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="rightGlow" cx="82%" cy="45%" r="45%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Text gradient -->
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5F3FF"/>
+      <stop offset="100%" stop-color="#BFA8FF"/>
+    </linearGradient>
+
+    <!-- Accent gradient -->
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C5CFF"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+
+    <!-- Grid pattern -->
+    <pattern id="gridPattern" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#243057" stroke-width="1" opacity="0.28"/>
+    </pattern>
+
+    <!-- Small dots -->
+    <pattern id="dotPattern" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#7E6AB9" opacity="0.22"/>
+    </pattern>
+
+    <!-- Soft shadow -->
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="10" flood-color="#8B5CF6" flood-opacity="0.20"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="420" rx="26" fill="url(#bgGradient)"/>
+
+  <!-- Ambient glows -->
+  <rect width="1280" height="420" rx="26" fill="url(#leftGlow)"/>
+  <rect width="1280" height="420" rx="26" fill="url(#rightGlow)"/>
+
+  <!-- Grid overlays -->
+  <rect x="0" y="0" width="1280" height="420" rx="26" fill="url(#gridPattern)"/>
+  <rect x="740" y="40" width="430" height="300" rx="18" fill="url(#dotPattern)" opacity="0.7"/>
+
+  <!-- Decorative panel lines -->
+  <g stroke="#2B3560" stroke-width="1.4" opacity="0.9" fill="none">
+    <rect x="34" y="34" width="1212" height="352" rx="20"/>
+    <path d="M66 74 H280"/>
+    <path d="M66 86 H212"/>
+    <path d="M980 336 H1190"/>
+    <path d="M1040 348 H1190"/>
+    <path d="M1120 60 H1200"/>
+    <path d="M1160 72 H1200"/>
+  </g>
+
+  <!-- Corner accents -->
+  <g stroke="#7C5CFF" stroke-width="2" fill="none" opacity="0.95">
+    <path d="M54 54 H104 M54 54 V104"/>
+    <path d="M1226 54 H1176 M1226 54 V104"/>
+    <path d="M54 366 H104 M54 366 V316"/>
+    <path d="M1226 366 H1176 M1226 366 V316"/>
+  </g>
+
+  <!-- Left content block -->
+  <g transform="translate(84,82)">
+    <!-- tiny label -->
+    <text x="0" y="0"
+          fill="#8F9BC8"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="18"
+          letter-spacing="4">PERSONAL PROFILE</text>
+
+    <!-- title -->
+    <text x="0" y="62"
+          fill="url(#titleGradient)"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="64"
+          font-weight="700"
+          letter-spacing="1">NEXORA</text>
+
+    <!-- accent line -->
+    <rect x="0" y="84" width="128" height="6" rx="3" fill="url(#accentLine)"/>
+
+    <!-- name -->
+    <text x="0" y="140"
+          fill="#F8FAFF"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="36"
+          font-weight="700">Rakshith Kanna</text>
+
+    <!-- role line -->
+    <text x="0" y="184"
+          fill="#B9C3E5"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="24"
+          letter-spacing="1">Developer • Cloud • Cybersecurity</text>
+
+    <!-- description -->
+    <text x="0" y="236"
+          fill="#97A4CC"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="20">Building practical technology projects and growing through</text>
+    <text x="0" y="264"
+          fill="#97A4CC"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="20">software development, cloud fundamentals and security learning.</text>
+
+    <!-- lower information chips -->
+    <g transform="translate(0,304)">
+      <rect x="0" y="0" width="170" height="38" rx="19" fill="#131B37" stroke="#33406E"/>
+      <text x="20" y="25"
+            fill="#D7DDF6"
+            font-family="Arial, Helvetica, sans-serif"
+            font-size="17">Midnight Blue</text>
+
+      <rect x="188" y="0" width="132" height="38" rx="19" fill="#131B37" stroke="#33406E"/>
+      <text x="214" y="25"
+            fill="#D7DDF6"
+            font-family="Arial, Helvetica, sans-serif"
+            font-size="17">Purple</text>
+
+      <rect x="338" y="0" width="160" height="38" rx="19" fill="#131B37" stroke="#33406E"/>
+      <text x="362" y="25"
+            fill="#D7DDF6"
+            font-family="Arial, Helvetica, sans-serif"
+            font-size="17">Static Design</text>
+    </g>
+  </g>
+
+  <!-- Right visual block -->
+  <g transform="translate(818,58)">
+    <!-- large visual panel -->
+    <rect x="0" y="0" width="360" height="304" rx="24"
+          fill="#0F1732"
+          stroke="#33406E"
+          filter="url(#softShadow)"/>
+
+    <!-- panel header -->
+    <text x="26" y="34"
+          fill="#9FADDA"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="15"
+          letter-spacing="2">IDENTITY MODULE</text>
+
+    <rect x="24" y="46" width="104" height="3" rx="2" fill="url(#accentLine)"/>
+
+    <!-- imported logo -->
+    <image href="./rk-logo.svg"
+           x="70" y="62"
+           width="220"
+           height="220"/>
+
+    <!-- tech footer details -->
+    <g transform="translate(28,264)">
+      <rect x="0" y="0" width="94" height="22" rx="11" fill="#161F41" stroke="#3A4676"/>
+      <text x="19" y="15"
+            fill="#C9D2F2"
+            font-family="Arial, Helvetica, sans-serif"
+            font-size="12">RK-ORB</text>
+
+      <rect x="108" y="0" width="102" height="22" rx="11" fill="#161F41" stroke="#3A4676"/>
+      <text x="128" y="15"
+            fill="#C9D2F2"
+            font-family="Arial, Helvetica, sans-serif"
+            font-size="12">NEXORA</text>
+
+      <rect x="224" y="0" width="104" height="22" rx="11" fill="#161F41" stroke="#3A4676"/>
+      <text x="241" y="15"
+            fill="#C9D2F2"
+            font-family="Arial, Helvetica, sans-serif"
+            font-size="12">PROFILE UI</text>
+    </g>
+  </g>
+</svg>
